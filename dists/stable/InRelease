@@ -4,39 +4,39 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Wed, 02 Dec 2026 19:27:37 +0000
+Date: Wed, 02 Dec 2026 20:17:56 +0000
 Description: GitPoulpi apt repository
 Label: GitPoulpi
 Origin: GitPoulpi
 Suite: stable
 MD5Sum:
- 3ce93106a2e5dadf84c1c78ee5e54a9c              186 Release
+ 2f2c19c52237e245a2a1cc5d3340a3b9              186 Release
  15fc4f6359c7a2c290493cc5431bb8be             4655 main/binary-amd64/Packages
- 09d8f6032adf499c731a0dde6e851c58             1428 main/binary-amd64/Packages.gz
+ 8c8607288e421c77c57bd00d0ea13b46             1428 main/binary-amd64/Packages.gz
  2dc82a5a5e528914b3439310fe896cd5             4655 main/binary-arm64/Packages
- 15ba66c22045afdc4c77092d550546e6             1424 main/binary-arm64/Packages.gz
+ 60dd53e3973b756013ce8940cff9b0da             1424 main/binary-arm64/Packages.gz
 SHA1:
- 33059bbefea212b78986041e7cd51964afec526f              186 Release
+ 6ccaff6d8c1c83ecf417b5a79fb8afdf8f92c041              186 Release
  60057e0e34e2f60ccd136d65a24b56cac2027742             4655 main/binary-amd64/Packages
- 2591420878b53a8025db6e86906f2a34fe3ae2af             1428 main/binary-amd64/Packages.gz
+ 8acde49ab66ad5c5fdd26914c50e406112ec39d4             1428 main/binary-amd64/Packages.gz
  bb22a6f9e528e8460afe10f1c887e16f30a10fcb             4655 main/binary-arm64/Packages
- 5b5cded6bf18becff70c4615707b20b75c824d93             1424 main/binary-arm64/Packages.gz
+ fe6924e7bd7ed4841bbf6bdbdcc798ce9809ecc6             1424 main/binary-arm64/Packages.gz
 SHA256:
- 06b3584498255657f3e78b32a39901ac53912e51f5b04a9591464b33e0cd09dd              186 Release
+ 29cc7450cf506a47b69138a4678955379d9141fd03f0c4114fdb663d043523b4              186 Release
  6dc31fb26eb9a9fcff56900b7334c48d87a300c70988eac1ec12f3d7cc64b983             4655 main/binary-amd64/Packages
- afeb87fc6db3621b37588b8ade73c4c234bb76bcc8eaf94d856a3cd1bd88e062             1428 main/binary-amd64/Packages.gz
+ d8c6deca94d6051f0e15881d546c26ac5701a4b95ed44dc55cdf1cd37837a987             1428 main/binary-amd64/Packages.gz
  29abca906f2dab708a848608c22769bdbd68f530d828dc842bfdb20e4eabcf6e             4655 main/binary-arm64/Packages
- c32239e937d346ea912a205d8b5383e3d6f008993bd24a8ef7c12ca328f216c1             1424 main/binary-arm64/Packages.gz
+ 89ebf8bbd7736584e39aa96f818bdecd14abb5ba02cee06a5adbaa5b32845512             1424 main/binary-arm64/Packages.gz
 SHA512:
- 29954ceb69d582b18f511ad4bc87cec11fff36c94186e50ef7e414052867e269f0fe63367eb358339c630f6e9d9ec1569e06b8d2c39893faab9bb13853ccc4c2              186 Release
+ 46bc37e871a7406a1edaba50902dacea91a316e854a23f55d3d7658db7ebe05602c99ac2bcf60b215e9a6673675bf0c7cba661a8601d650327212c4c507033ac              186 Release
  5c29add296dc83f34194ab4ec87b90458a2f8f6738c9bf7a53ae1d37a11181d314c0a33a5b41b2a971fdde99eeaf42eeb5cb3bbda44495c9c5293f1dfa77ed5c             4655 main/binary-amd64/Packages
- 17eaefbbffe2109188a47d7679e3d79eafc4e50f09a2843f609c501ff0749ec48d19a8570c9fdc379309934540045b099d8ff3b313aeb7e8a0d44eb6e00baf6a             1428 main/binary-amd64/Packages.gz
+ bfdd5cbfcfdaeb15ae2a5b10bb418e29d60077b73285b183bc7c33848dc61a53059c8304b39c1c141d90ff1f9978467e37b9e7213691f23724558ce77c5987a4             1428 main/binary-amd64/Packages.gz
  4bf132e664f57279289c15ff04a05375d1ef5678521ef433bea89b5d271572821113b3939b329ee1448be190ee286ce0abc17e8cbfe2e9cb88a9b502ea8dd47d             4655 main/binary-arm64/Packages
- 6810e2d0463223024b05654e43723dec4241c41be7add7e702caa231dcbede909db9031b363d8879675d70363d6a83d1aec5874db956afdfd0326f5daec8b8c6             1424 main/binary-arm64/Packages.gz
+ f2626e9aa43094bcddb42d9c854f6f34adf96a58aed938eed506ac331813e260b6d01d403208c4c768d339e60907075e783a4aa70826ddf1766fbcf9fdd659cd             1424 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSakfCO22OyXg38rkpbyF4Xn7XFpAUCaxBxKQAKCRBbyF4Xn7XF
-pPYgAQCS/TlAzWyIo7qUwoWPWUwpZGQC0RuSM94iA+jUg7U5MQD/enaZKgzQZ1gZ
-3cRSlOfBsmQF3Px5lt66A39MbVN9wQc=
-=GSEj
+iHUEARYKAB0WIQSakfCO22OyXg38rkpbyF4Xn7XFpAUCaxB89AAKCRBbyF4Xn7XF
+pBarAQDPZFL8+tN+md4wJlycjGkfyybGlvLB6dxl1tIuoSseYgD+KhDB5ewWO1Xj
+KEauWipq2Hkzi8GhRgA6epV5hBJFhgc=
+=XGQW
 -----END PGP SIGNATURE-----
