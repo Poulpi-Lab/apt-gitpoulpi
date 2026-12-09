@@ -1,26 +1,5 @@
 Package: gitpoulpi
 Architecture: amd64
-Version: 1.4.0-1
-Priority: optional
-Section: vcs
-Maintainer: GitPoulpi contributors <noreply@users.noreply.github.com>
-Installed-Size: 138631
-Depends: git, libc6 (>= 2.34), zlib1g (>= 1:1.1.4)
-Recommends: git-lfs
-Filename: pool/gitpoulpi_1.4.0-1_amd64.deb
-Size: 32571788
-MD5sum: f14bef41334434f8f6a763aafe002226
-SHA1: a1cd2a2b7a41d4048432f36260604c3b6cc6aa01
-SHA256: 90c304bd4eec7d5ecb0ec3c91122955a7d32cb201da77cf965feb6361b2401f2
-SHA512: b539435c4d1232421a067be0a85c6a9b141162d25966b63062c3dfc0861b308c28337eac3da3c57239a098f57a02508d88b7c60d74bec6729009000963b69522
-Homepage: https://github.com/Poulpi-Lab/GitPoulpi
-Description: `gitpoulpi` scriptable CLI: an IPC client over gitpoulpi-ipc, auto-starting its
- target session's daemon on first use.
- A Git client for the terminal with a clickable commit graph, a command palette,
- hosting integrations, a scriptable CLI and an MCP server.
-
-Package: gitpoulpi
-Architecture: amd64
 Version: 1.4.1-1
 Priority: optional
 Section: vcs
@@ -97,6 +76,27 @@ MD5sum: aceb5d0af4ed05a5d5b74ce928ca2b5b
 SHA1: 4351606037c34f0417c628a3dbe842ee42ddc5d0
 SHA256: a3a8fe76393247e38c8517faeb92991cedc97c32ad378aea5e8529d69fc9c261
 SHA512: a06f65d3b4f1f201e79d21abe597d813fe67f9b490a6459d66a725bb2802fc9d7e4505aee50376a660bd872dd313a8dda2dfb3e7a08efc0dd72c4d50c372f01f
+Homepage: https://github.com/Poulpi-Lab/GitPoulpi
+Description: `gitpoulpi` scriptable CLI: an IPC client over gitpoulpi-ipc, auto-starting its
+ target session's daemon on first use.
+ A Git client for the terminal with a clickable commit graph, a command palette,
+ hosting integrations, a scriptable CLI and an MCP server.
+
+Package: gitpoulpi
+Architecture: amd64
+Version: 1.6.0-1
+Priority: optional
+Section: vcs
+Maintainer: GitPoulpi contributors <noreply@users.noreply.github.com>
+Installed-Size: 141212
+Depends: git, libc6 (>= 2.34), zlib1g (>= 1:1.1.4)
+Recommends: git-lfs
+Filename: pool/gitpoulpi_1.6.0-1_amd64.deb
+Size: 33209888
+MD5sum: 3ed7d3d43dc32256d17484d8beb77883
+SHA1: d9284047eedd42db41bf704c5c12d675381377a4
+SHA256: 4fa0ddab95fb98935f3c71040ed1ef611e43e80f68d05ec1ebedc904f171db53
+SHA512: 08dbfd19e3c3843798a29a2521d6111f0e7158a12dfb90f23c48bcb59ed30676e825410d71c5b2130504fe810a1cb1938f86ec36f926204588ab95eb378cc29c
 Homepage: https://github.com/Poulpi-Lab/GitPoulpi
 Description: `gitpoulpi` scriptable CLI: an IPC client over gitpoulpi-ipc, auto-starting its
  target session's daemon on first use.

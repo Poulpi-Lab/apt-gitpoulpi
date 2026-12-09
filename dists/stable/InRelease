@@ -4,39 +4,39 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Fri, 04 Dec 2026 19:37:01 +0000
+Date: Wed, 09 Dec 2026 11:45:53 +0000
 Description: GitPoulpi apt repository
 Label: GitPoulpi
 Origin: GitPoulpi
 Suite: stable
 MD5Sum:
- d3e119ba1d8fb3bdef2f7fdbbab67455              186 Release
- e49753799226979fc3d1a2e10f6179ef             4655 main/binary-amd64/Packages
- 47695a8f55103061daedc133a546d037             1427 main/binary-amd64/Packages.gz
- 895f03fbedb1bfc4679f532ad5ed7fde             4655 main/binary-arm64/Packages
- bbce68935b6014ab142bb7014790a0ce             1423 main/binary-arm64/Packages.gz
+ 1146a8782ea2574fa405c0ba1cef893f              186 Release
+ 8163d410a95c9d4090710e1f7f9698dd             4655 main/binary-amd64/Packages
+ 401abc32eca4d7f6974476f903b3ebbf             1425 main/binary-amd64/Packages.gz
+ a103f12ccb201ea0f18749de67eb64b2             4655 main/binary-arm64/Packages
+ cc3e3f064f7cf4fe1b6c0ed7e93ea15a             1428 main/binary-arm64/Packages.gz
 SHA1:
- cbe72b9b7ffb12ea3ef472c047c7c70d509fb9c9              186 Release
- db4060d01a0a2b30eb868bb3f3dc48734e4d94d8             4655 main/binary-amd64/Packages
- 2f2e76962884358d6e4a2875d553ad351eede90e             1427 main/binary-amd64/Packages.gz
- c31bfa9cc2e90f7dc39d7affbd2ec701f833234f             4655 main/binary-arm64/Packages
- cfc5be17a51f8822749db86d6fca1cb4e15c3550             1423 main/binary-arm64/Packages.gz
+ a401ad67c504ef3a775eeb7d96be131c12fc22bb              186 Release
+ c7a3cb56bdc932816909dee7e0104d46ee4a0535             4655 main/binary-amd64/Packages
+ e875834f376203ebc9c05c33de619adf150e3b8f             1425 main/binary-amd64/Packages.gz
+ 98a273dd5338e9ffa1237e7be7d74b3c0bf40f7b             4655 main/binary-arm64/Packages
+ 41b3be42030ca0d200c3f4d3c55e76cc1d872e1b             1428 main/binary-arm64/Packages.gz
 SHA256:
- ae33316127d7112d94cd31c79c48173a281d79ab275c5c34a799bc53c4482374              186 Release
- b987dfc33765a587f5d37b592698767c16e15a1e71c659b6c659f8a24106bb71             4655 main/binary-amd64/Packages
- 18ad50d5c9a349a837ad4d92a31ff3f3e6a68b1ece55ad71efa02975cc122b90             1427 main/binary-amd64/Packages.gz
- 608dfc2526affbbcbd25a6854119433c9322954f6ac9aad03c522bd8fdb201dc             4655 main/binary-arm64/Packages
- f1117b4e8ef53ebc5b38c24504f71e7a6104e1bdefb5906e9c43ddced0ffe90f             1423 main/binary-arm64/Packages.gz
+ 18c7c775802f2090f1880201d3f7b7dd451c2424a3f70930e786f6da46c8829c              186 Release
+ 74002c7461757ea07e77c35404e1ce77e3bc4a0cd45e3f5a83904e6e58edf815             4655 main/binary-amd64/Packages
+ 0272a7ea77bb280338fe3b77fdb900039303d58ee5a1a37a7cb916f933e0a4ce             1425 main/binary-amd64/Packages.gz
+ d6a4517168ff181114c2089a5b198e26b2fadacb99ebbad1c8b60a4ee6106c1b             4655 main/binary-arm64/Packages
+ b8910c3aa112771c64fe323d801f0f3938059ae36c24b2db81cee7c9b4e8fead             1428 main/binary-arm64/Packages.gz
 SHA512:
- 8bfe0cec70848013d691c8ed2f9a3345e6412051fcbb3a17fd06d4f57bd7859d37d416667475d3cc79223168d6311bd870c99bfb8417c87076b6f7a901aed54f              186 Release
- 7d635f0198000be4caf947ddc65cc36d59e90fd8fa70a644b6efe613af3558cceed7d6903f937ff7eb732c249cdfc95192b0783260f73c9c681c7b03e57f9e12             4655 main/binary-amd64/Packages
- 5cbbf385dc18c3b7d634355856d24904b75a7ab10aeaa3a9d5aa287a7d4d2705db8616becd2de3b2e86a51b1dfaea467c407844ab57e4fe7ffc2d9287ffc8af4             1427 main/binary-amd64/Packages.gz
- a9f1327d44b5a6b02cba4a504d6f9d9f57b0e663732863c15380a142e6dcfb0507dc793fd8d44f9a7563116f0e528dd3789689e0136b30442e38ca6cb53b9a7d             4655 main/binary-arm64/Packages
- 57fdde857e62810d727979669513a268960a8c750068bceae3038492225fd9eae297425c15ee948b7dda9d92b382d8304ee7014c898d8da4edc40ba1de21c51b             1423 main/binary-arm64/Packages.gz
+ de0a93364c3370fca81a6253fa4616cca84a58c3c0ed6e200d2b2d0df2eef8c2c6326b4dd7a9977b67a0ccd36105bb355d5c38d5882674b7e3a127d0e8171e82              186 Release
+ 6ccbf4fd42f303c7c0e6757e986ecfd3b4f3ab257fff0fde843ffca61b04c132206b94f18353f37e48fbd481650f7cb611b032252b0c2e4f0509fed9d029c912             4655 main/binary-amd64/Packages
+ ac4bea1e0cba5e7074c2d425e06df741448b1a3e29c889bb876836204f691344b4afc058e9344dcc5b61d967ca0921be9505b7d1320770a41b8ba09f5fc738e0             1425 main/binary-amd64/Packages.gz
+ 84474cd5118c3113aeef3a88388bebde0015bb01b132a28adb28470fbc52b56f01617770d6752366a23f5ff61c315e814e2b5f115fb9f112281a280ef4cb85a6             4655 main/binary-arm64/Packages
+ a8ee6f45058b8abf6ec409cb01b5b198b8cbc4365d0f9a04fe23726190927aea30278d262efc0088d02b168d83e6f3fd4f8bcf043e336ea228474c625aa95530             1428 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSakfCO22OyXg38rkpbyF4Xn7XFpAUCaxMWXQAKCRBbyF4Xn7XF
-pHstAQCgcb51h/dCX98dm1qQbuSSqgRFef6D0EZPT6uuO7It9AEA1gNFTgJkUBiv
-HEuyvYVZLsC+epS9z+Du+WhBaMZsNAM=
-=xgqm
+iHUEARYKAB0WIQSakfCO22OyXg38rkpbyF4Xn7XFpAUCaxk/cQAKCRBbyF4Xn7XF
+pGlhAQCeaI+qP2uvnGH+/IUWfxuVWukaq7gTdSQkZsyZqg97yQD/d5U0PmJj04WI
+MOzWZydNJOQotQpQbFIXO/EdCwHPFgw=
+=Txwz
 -----END PGP SIGNATURE-----
